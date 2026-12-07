@@ -1,114 +1,56 @@
-<div align="center">
+# Gabriel Linard
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+o+Gabriel+%F0%9F%91%8B;Desenvolvedor+Full-Stack+%F0%9F%92%BB;Rumo+a+AppSec+%26+Security+Engineering+%F0%9F%94%90;Sempre+aprendendo%2C+sempre+construindo+%F0%9F%9A%80" alt="Typing SVG" />
+### Software · Systems · Security
 
-</div>
+Estudante de **Ciência da Computação na UniCEUB** e desenvolvedor técnico na **BSB Comunicação & Estratégia**.
 
-<br>
+Estou migrando de desenvolvimento full-stack para **AppSec e Security Engineering**, construindo sistemas para entender o que existe por baixo das abstrações — do kernel ao produto.
 
-## 🧑‍💻 Sobre mim
+[GitHub](https://github.com/37Linard) · [LinkedIn](https://www.linkedin.com/in/gabriel-linard) · [Instagram](https://www.instagram.com/linard.zip/) · [E-mail](mailto:gabrielinard37@gmail.com)
 
-Curso **Ciência da Computação** na UniCEUB (formatura em 2027) e migro o foco pra **Security Engineering / AppSec**: Linux, redes, OWASP Top 10 — aplicando isso em projetos de sistemas de baixo nível: um SO bare-metal em Rust, um banco de dados relacional do zero em C++20 e um agente de IA local com sandboxing e guardas de segurança.
+---
 
-```txt
-const gabriel = {
-  formacao: "Ciência da Computação @ UniCEUB (2023 – 2027)",
-  papel_atual: "Desenvolvedor técnico @ BSB Comunicação & Estratégia",
-  direcao: "Full-Stack → AppSec & Security Engineering",
-  proximos_marcos: ["CompTIA Security+", "AWS Cloud Practitioner"],
-  filosofia: "Learning by doing. Coding with purpose."
-};
-```
+## Projetos em destaque
 
-- 🔭 **Atualmente:** desenvolvedor técnico na BSB Comunicação & Estratégia 
-- 🛡️ **Direção:** migrando de full-stack para AppSec / Security Engineering
-- 🎯 **Próximos marcos:** CompTIA Security+ e AWS Cloud Practitioner
+### IA—Omega · agente de IA local
 
+Agente autônomo rodando 100% local com Ollama, arquitetura multi-agente, RAG híbrido e 32 ferramentas. A execução é isolada em WASM/Docker e conta com proteção contra prompt injection, SSRF, HITL e audit log.
 
-<br>
+**Python · Ollama · WASM · Docker** · [ver repositório →](https://github.com/37Linard/IA---Omega)
 
-## 🐍 Minha atividade
+### SO—RUST · sistema operacional bare-metal
 
-<div align="center">
+Sistema operacional x86_64 escrito do zero em Rust: boot, GDT/IDT, paginação, heap allocator, syscalls com salto real para ring3, rede e compositor gráfico multi-janela.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/37Linard/37Linard/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/37Linard/37Linard/output/github-snake.svg" />
-  <img alt="snake animation dos commits" src="https://raw.githubusercontent.com/37Linard/37Linard/output/github-snake.svg" />
-</picture>
+**Rust · x86_64 · Kernel · Networking** · [ver repositório →](https://github.com/37Linard/SO---RUST)
 
-</div>
+### MiniDB · banco de dados relacional
 
-<br>
+Engine construída em C++20 sem bibliotecas externas: storage engine paginado, buffer pool com LRU, índice B+Tree e Write-Ahead Log. Um estudo prático inspirado no CMU 15-445.
 
-## 🛠️ Tecnologias
+**C++20 · B+Tree · WAL · Storage** · [ver repositório →](https://github.com/37Linard/MiniDB)
+
+---
+
+## Stack
 
 **Linguagens**
+C++ · Rust · Python · JavaScript
 
-![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=c%2B%2B&logoColor=39D353)
-![Rust](https://img.shields.io/badge/Rust-0D1117?style=for-the-badge&logo=rust&logoColor=39D353)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=39D353)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=39D353)
+**Web & Backend**
+HTML · CSS · React · Node.js · Flask · FastAPI
 
-**Frontend**
+**Dados & Infraestrutura**
+MySQL · SQL Server · Linux · Git · Docker · Railway
 
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=39D353)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=39D353)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=39D353)
+---
 
-**Backend & Automação**
+## Em foco
 
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=39D353)
-![Flask](https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=39D353)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=39D353)
-![Google Apps Script](https://img.shields.io/badge/Apps%20Script-0D1117?style=for-the-badge&logo=google&logoColor=39D353)
+- Construção de sistemas de baixo nível e ferramentas técnicas.
 
-**Bancos de Dados**
+- Segurança de aplicações, redes e arquitetura defensiva.
 
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=39D353)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-0D1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=39D353)
+- CompTIA Security+ e AWS Cloud Practitioner.
 
-**Segurança & Infraestrutura**
-
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=39D353)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=39D353)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=39D353)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=39D353)
-![Railway](https://img.shields.io/badge/Railway-0D1117?style=for-the-badge&logo=railway&logoColor=39D353)
-![VS Code](https://img.shields.io/badge/VS%20Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=39D353)
-
-<br>
-
-## 🚀 Projetos em Destaque
-
-<div align="center">
-
-[![IA---Omega](https://img.shields.io/badge/GitHub-IA--Omega-0D1117?style=for-the-badge&logo=github&logoColor=39D353)](https://github.com/37Linard/IA---Omega)
-[![SO---RUST](https://img.shields.io/badge/GitHub-SO--RUST-0D1117?style=for-the-badge&logo=github&logoColor=39D353)](https://github.com/37Linard/SO---RUST)
-[![MiniDB](https://img.shields.io/badge/GitHub-MiniDB-0D1117?style=for-the-badge&logo=github&logoColor=39D353)](https://github.com/37Linard/MiniDB)
-
-</div>
-
-**🤖 IA---Omega** — Agente de IA autônomo rodando 100% local (Ollama), sem dependência de APIs pagas. Arquitetura multi-agente com 32 ferramentas, RAG híbrido, sandbox WASM/Docker para execução isolada, e camada de segurança completa (guard de prompt-injection, proteção SSRF, HITL por nível de risco, audit log).
-
-**🦀 SO---RUST** — Sistema operacional bare-metal escrito do zero em Rust (x86_64): boot, GDT/IDT, paginação, heap allocator, syscalls com salto real pra ring3, driver de rede (ARP/ICMP/UDP/TCP) e compositor gráfico multi-janela — sem depender de nenhum SO por baixo.
-
-**🗄️ MiniDB** — Banco de dados relacional construído do zero em C++20, sem bibliotecas externas na engine: storage engine paginado, buffer pool com LRU, B+Tree indexada e Write-Ahead Log — projeto de estudo estilo CMU 15-445.
-
-> Além dos repositórios públicos, também desenvolvo sistemas internos para a BSB Comunicação & Estratégia: um pipeline Flask + ReportLab para geração automática de PDFs de clientes, uma landing page de RSVP com back-end em Google Apps Script, e o sistema de registro de marca da BRFW.
-
-<br>
-
-## 📫 Vamos conversar?
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-linard)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/linard.zip/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielinard37@gmail.com)
-
-<br>
-
-*"Learning by doing. Coding with purpose."*
-
-</div>
+> Learning by doing. Coding with purpose.
