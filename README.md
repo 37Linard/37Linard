@@ -6,7 +6,7 @@ Estudante de **Ciência da Computação na UniCEUB** e desenvolvedor técnico na
 
 Estou migrando de desenvolvimento full-stack para **AppSec e Security Engineering**, construindo sistemas para entender o que existe por baixo das abstrações — do kernel ao produto.
 
-[GitHub](https://github.com/37Linard) · [LinkedIn](https://www.linkedin.com/in/gabriel-linard) · [Instagram](https://www.instagram.com/linard.zip/) · [E-mail](mailto:gabrielinard37@gmail.com)
+[GitHub](https://github.com/37Linard) · [LinkedIn](https://www.linkedin.com/in/gabriel-linard) · [Instagram](https://www.instagram.com/linard.dev/) · [E-mail](mailto:gabrielinard37@gmail.com)
 
 ---
 
